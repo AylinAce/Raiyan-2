@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FIFA Player Pick</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #1e90ff;
+      margin-bottom: 40px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .players {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .player-card {
+      background: white;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+      border-radius: 10px;
+      padding: 20px;
+      width: 30%;
+      min-width: 280px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .player-header {
+      font-weight: 700;
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+      color: #222;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .player-header span {
+      flex: 1 1 auto;
+    }
+    .stats {
+      font-size: 0.9rem;
+      line-height: 1.4;
+      margin-bottom: 15px;
+    }
+    .stats strong {
+      color: #1e90ff;
+    }
+    a.about-link {
+      align-self: flex-start;
+      padding: 8px 15px;
+      background-color: #1e90ff;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+      margin-top: auto;
+    }
+    a.about-link:hover {
+      background-color: #1c7ed6;
+    }
+    @media (max-width: 900px) {
+      .players {
+        flex-direction: column;
+        gap: 25px;
+      }
+      .player-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Dangerous Trio of football</h1>
+  <div class="container">
+    <div class="players">
+      <div class="player-card">
+        <div class="player-header">
+          <span>1. 94 MESSI</span>
+        </div>
+        <div class="stats">
+          <p><strong>Goals:</strong> 850+</p>
+          <p><strong>Assists:</strong> 350+</p>
+          <p><strong>Nickname:</strong> La Pulga</p>
+          <p><strong>Defenders humiliated:</strong> 1000+</p>
+        </div>
+        <a href="messi.html" class="about-link">About</a>
+      </div>
+
+      <div class="player-card">
+        <div class="player-header">
+          <span>2. 94 RONALDO</span>
+        </div>
+        <div class="stats">
+          <p><strong>Goals:</strong> 900+</p>
+          <p><strong>Assists:</strong> 250+</p>
+          <p><strong>Nickname:</strong> El Bicho</p>
+          <p><strong>Nets torn:</strong> 500+</p>
+        </div>
+        <a href="ronaldo.html" class="about-link">About</a>
+      </div>
+
+      <div class="player-card">
+        <div class="player-header">
+          <span>3. 94 Neymar</span>
+        </div>
+        <div class="stats">
+          <p><strong>Goals:</strong> 450+</p>
+          <p><strong>Assists:</strong> 250+</p>
+          <p><strong>Nickname:</strong> The Prince</p>
+          <p><strong>Ankles shattered:</strong> 1500+</p>
+        </div>
+        <a href="neymar.html" class="about-link">About</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
